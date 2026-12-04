@@ -388,3 +388,8 @@ body {
 .nav-item.active {
   color: var(--accent-brown);
 }
+
+.fav-btn.saved svg {
+  fill: var(--accent-brown);
+  stroke: var(--accent-brown);
+}
